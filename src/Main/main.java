@@ -1,15 +1,16 @@
 package Main;
-import model.Veiculos;
+
+import model.Veiculo;
+
 public class main {
     public static void main(String[] args) {
 
+        Veiculo veiculo = new Veiculo("joao", "H@AG#", 0);
+        System.out.println("Combustivel atualizado: " + veiculo.getNivelCombustivel());
 
-        Veiculos v1 = new Veiculos("joao", "H@AG#", 0);
-        System.out.println("combustivel atualizado "  + v1.getCombustivel() );
+        veiculo.adicionarCombustivel(200);
+        veiculo.gastarCombustivel(50);
 
-        v1.adicionar(200);
-        v1.gasta(50);
-
-        System.out.println("Dono: " + v1.getNome() + " | placa: " + v1.getPlaca() + " | Gasolina: " + v1.getCombustivel());
+        System.out.println("Dono: " + veiculo.getNomeProprietario() + " | Placa: " + veiculo.getPlacaVeiculo() + " | Gasolina: " + veiculo.getNivelCombustivel());
     }
 }
